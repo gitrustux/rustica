@@ -6,7 +6,7 @@
 
 //! Rustica Shell
 //!
-//! This is the main shell for Rustux OS.
+//! This is the main shell for Rustica OS (on the Rustux kernel).
 //! It runs as a userspace process and provides an interactive command-line interface.
 
 #![no_std]
@@ -157,7 +157,7 @@ fn print_welcome() {
     theme::set_color(theme::DRACULA_PURPLE);
     print("╔════════════════════════════════════════════════════════════════╗\n");
     print("║                                                                ║\n");
-    print("║                    Welcome to Rustux OS                        ║\n");
+    print("║                    Welcome to Rustica OS                       ║\n");
     print("║                    Dracula Theme v1.0                          ║\n");
     print("║                                                                ║\n");
     print("║  Type 'help' for available commands                           ║\n");
