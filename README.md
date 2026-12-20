@@ -21,6 +21,12 @@ UEFI Firmware → BOOTX64.EFI → Kernel → Init (PID 1) → Shell (PID 2)
 ### Download Live Image
 
 Visit https://rustux.com/rustica/ to download the latest live USB image.
+The images are in a folder per channel and architecture:
+`https://rustux.com/rustica/stable/amd64/` (x86-64 PCs),
+`…/stable/arm64/` (64-bit ARM, a preview), and `…/testing/amd64/`,
+`…/testing/arm64/` for test builds; each folder has a `SHA256SUMS`, each
+image its `.sha256`, and https://rustux.com/rustica/releases.json lists
+them all (version, date, size, SHA-256).
 
 ### Write to USB
 
@@ -29,7 +35,7 @@ Visit https://rustux.com/rustica/ to download the latest live USB image.
 lsblk
 
 # Write the image (replace /dev/sdX with your device)
-sudo dd if=rustica-live-amd64-0.1.0.img of=/dev/sdX bs=4M status=progress conv=fsync
+sudo dd if=rustica-live-amd64-VERSION.img of=/dev/sdX bs=4M status=progress conv=fsync
 sudo sync
 ```
 

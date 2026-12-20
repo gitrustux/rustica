@@ -385,7 +385,11 @@ chmod +x build-live-image.sh
 RUSTUX_VERSION=1.0.0 ./build-live-image.sh
 ```
 
-**Output:** `/var/www/rustux.com/html/rustica/rustica-live-amd64-{VERSION}.img`
+**Output:** `/var/www/rustux.com/html/rustica/testing/amd64/rustica-live-amd64-{VERSION}.img`
+(`OUTPUT_DIR` overrides it; `RUSTUX_ARCH=arm64`: `testing/arm64/`).
+Releases are made with rustux's `scripts/release.sh` (its
+`docs/RELEASES.md`): the folders per channel and architecture, and
+`html/rustica/releases.json`.
 
 ---
 
