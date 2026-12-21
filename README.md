@@ -23,8 +23,9 @@ UEFI Firmware → BOOTX64.EFI → Kernel → Init (PID 1) → Shell (PID 2)
 Visit https://rustux.com/rustica/ to download the latest live USB image.
 The images are in a folder per channel and architecture:
 `https://rustux.com/rustica/stable/amd64/` (x86-64 PCs),
-`…/stable/arm64/` (64-bit ARM, a preview), and `…/testing/amd64/`,
-`…/testing/arm64/` for test builds; each folder has a `SHA256SUMS`, each
+`…/stable/arm64/` (64-bit ARM, a preview), `…/stable/riscv64/` (64-bit
+RISC-V with UEFI, a preview, from its first stable release), and
+`…/testing/amd64/`, `…/testing/arm64/`, `…/testing/riscv64/` for test builds; each folder has a `SHA256SUMS`, each
 image its `.sha256`, and https://rustux.com/rustica/releases.json lists
 them all (version, date, size, SHA-256).
 
@@ -173,7 +174,7 @@ To move to a newer kernel: `git submodule update --remote repo/kernel`, then com
 - Networking stack (TCP/IP) (done: phase D)
 - Ext2/3 filesystem support (done: ext2 and ext4, steps 15-16)
 - Packages and updates: one tool, `rpg` (`rpg update`, `rpg upgrade`, `rpg install`), one signed repository at https://rustux.com/download/rustica, retired releases on archive.rustux.com (phase E, `PACKAGES.md` in the Rustux project)
-- ARM64 and RISC-V architecture support
+- ARM64 and RISC-V architecture support (done in QEMU, riscv64 from 0.2.57; no ARM or RISC-V board tested yet)
 
 ## Dracula Theme (MANDATORY INVARIANT)
 
